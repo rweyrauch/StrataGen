@@ -16,7 +16,7 @@
   "dependencies": {
     "@types/jquery": "^3.5.33",
     "jquery": "^3.7.1",
-    "papaparse": "^5.3.1",
+    "papaparse": "^5.7.1",
     "typescript-json-serializer": "^2.5.3"
   },
   "devDependencies": {
